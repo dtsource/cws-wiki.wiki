@@ -1037,7 +1037,7 @@ Authorization: Bearer <JWT>
 
 RESPONSE
 
-If request is successful you will receive a response with status 200 and a JSON message response with information about the newly created users.
+If request is successful you will receive a response with status 200 and a JSON message response with information about the approved users.
 
 e.g.
 ```
@@ -1049,7 +1049,7 @@ e.g.
   "user_events": [
     {
       "user_id": 1137,
-      "event": "created",
+      "event": "approved",
       "active": true,
       "status": "Approved",
       "roles": "Worker",
@@ -1108,7 +1108,7 @@ e.g.
     },
     {
       "user_id": 1137,
-      "event": "created",
+      "event": "approved",
       "active": true,
       "status": "Approved",
       "roles": "Worker",
@@ -1158,9 +1158,9 @@ e.g.
 }
 ```
 
-Note: you will only receive deactivated users who have been deactivated since the last time you made this request or since the given date for the given subsidiary. Any fields which do not have a value will display as `null`.
+Note: you will only receive approved users who have been approved since the last time you made this request or since the given date for the given subsidiary. Any fields which do not have a value will display as `null`.
 
-There are 2 main reasons why your request may be unsuccessful. A subsidiary with that code does not exist or there are no deactivated users since the last time you made this request. If either of these are the case you will receive a response to notify you.
+There are 2 main reasons why your request may be unsuccessful. A subsidiary with that code does not exist or there are no approved users since the last time you made this request. If either of these are the case you will receive a response to notify you.
 
 e.g.
 ```
@@ -1175,7 +1175,7 @@ or
 ```
 {
   "status": 206,
-  "message": "There are no new deactivated user events since the last time you made a request on 2019-01-02 11:44:11 +0000 for subsidiary with code 123"
+  "message": "There are no new approved user events since the last time you made a request on 2019-01-02 11:44:11 +0000 for subsidiary with code 123"
 }
 ```
 ****************************
