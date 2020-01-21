@@ -2,41 +2,6 @@
 
 ## Authentication
 
-We will be using JSON Web Tokens (JWT) and OAuth 2.0 protocol for secure authentication.
-
-1. User logs-in and authenticates - authentication will be handled by devise, but we have created a separate API sessions controller `app\controllers\api\v1\sessions_controller.rb` so any modifications do not affect the current sessions controller for web access.
-
-2. If the authentication is successful Devise will send back in the response a JWT - this will be sent back in the response header.
-
-3. This JWT will contain information in the payload about the user such as `user_id`. This allows you to use devise's built in helper method `current_user` in the controller.
-
-4. The user will have to send this JWT on future requests - this JWT is expected to be in the request header in a key/value format: `Authorization: Bearer <JWT>`. Using OAuth 2.0 protocol.
-
-5. This token tells the server on every request that this user is authenticated and contains the `user_id` in the payload.
-
-6. We will have two ways of destroying the token, either after a certain amount of time has expired (currently 1 hour), or through the user making an HTTP request to our API sessions controller `api_deauthentication` method.
-
-We will be using this gem to configure devise to create and send a JWT and then use it for authentication on future requests:
-https://github.com/waiting-for-dev/devise-jwt
-
-**For additional security the API will only be able to be accessed by users in the database who have a role of global admin**. If a user who is not a global admin tries to access the API with their credentials they will receive a `403 Forbidden` response:
-
-```
-{
-    "status": 403,
-    "message": "Access only granted to Global Admins"
-}
-```
-
-**********************
-**********************
-**********************
-
-## 1.2 End Users:
-
-
-## Authentication
-
 REQUEST
 
 Authenticating with the API (log-in)
@@ -67,9 +32,18 @@ Note: For initial authentication (log-in) you do not need any authentication.
 
 RESPONSE
 
-If log-in is successful the response status will be 201. You will also receive a JWT in the response header `Authorization`. If unsuccessful the response status will be 401 and the error will be returned as JSON.
+If log-in is successful the response status will be 201. **You will also receive a JWT in the response header `Authorization`**. If unsuccessful the response status will be 401 and the error will be returned as JSON.
 
 **You will need to use this JWT for all requests to the API, it will expire automatically after 1Hour, after which you will have to log-in again to receive another JWT.**
+
+**For additional security the API will only be able to be accessed by users in the database who have a role of global admin**. If a user who is not a global admin tries to access the API with their credentials they will receive a `403 Forbidden` response:
+
+```
+{
+    "status": 403,
+    "message": "Access only granted to Global Admins"
+}
+```
 
 **************************************************
 
