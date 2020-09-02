@@ -5,7 +5,7 @@
 
 [2.1 Cost Codes](#1-cost-codes)
 
-[2.2 Budget Codes](#2-cudget-codes)
+[2.2 Budget Codes](#2-budget-codes)
 
 [2.3 GL Codes](#3-gl-codes)
 
