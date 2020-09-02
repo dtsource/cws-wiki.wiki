@@ -1,4 +1,13 @@
 ## API
+[Authentication](#Authentication)
+
+[Finance Codes](#Finance-Codes)
+
+   [Cost Codes](#Cost-Codes)
+
+   [Budget Codes](#Budget-Codes)
+
+   [GL Codes](#GL-Codes)
 
 ## Authentication
 
