@@ -1,13 +1,27 @@
 ## API
-[Authentication](#Authentication)
+[1 Authentication](#authentication)
 
-[Finance Codes](#Finance-Codes)
+[2 Finance Codes](#finance-codes)
 
-   [Cost Codes](#Cost-Codes)
+[2.1 Cost Codes](#1-cost-codes)
 
-   [Budget Codes](#Budget-Codes)
+[2.2 Budget Codes](#2-cudget-codes)
 
-   [GL Codes](#GL-Codes)
+[2.3 GL Codes](#3-gl-codes)
+
+[3 Payrolls](#payrolls)
+
+[4 User Events](#user-events)
+
+[4.1 Getting the created workers for a given subsidiary](#getting-the-created-workers-for-a-given-subsidiary)
+
+[4.2 Getting the created workers for a given subsidiary from a given event_id](#getting-the-created-workers-for-a-given-subsidiary-from-a-given-event_id)
+
+[4.3 Getting the deactivated workers for a given subsidiary](#getting-the-deactivated-workers-for-a-given-subsidiary)
+
+[4.4 Getting the approved workers](#getting-the-approved-workers)
+
+[4.5 Getting the updates a worker has made for a given subsidiary](#getting-the-updates-a-worker-has-made-for-a-given-subsidiary)
 
 ## Authentication
 
