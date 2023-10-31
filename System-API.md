@@ -786,12 +786,26 @@ e.g.
           "phone": "7963484521"
         },
         "bank_detail": {
-          "account_name": "a",
-          "bank_name": null,
-          "account_number": "22222227",
-          "sort_code": "111111",
-          "roll_number": null,
-          "branch_name": "a"
+          "account_name": "Account name",
+                "bank_name": "bank",
+                "roll_number": "roll",
+                "branch_name": "branch",
+                "has_account": true,
+                "company_id": 1,
+                "validated_at": "2023-09-18T14:31:14.711+01:00",
+                "bank_address": "ss",
+                "bank_number": null,
+                "swift_code": null,
+                "bic_code": null,
+                "routing_number": null,
+                "non_uk_bank_details_document_file_name": null,
+                "non_uk_bank_details_document_content_type": null,
+                "non_uk_bank_details_document_file_size": null,
+                "non_uk_bank_details_document_updated_at": null,
+                "account_number": "11111111",
+                "sort_code": "100000",
+                "non_uk_account_number": null,
+                "iban": null 
         },
         "pay_grade_detail": {
             "expiry_date": null,
