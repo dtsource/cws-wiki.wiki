@@ -927,27 +927,46 @@ e.g.
       "event_id": 817,
       "time": "2018-12-27T15:42:32.615+00:00",
       "user_id": 1137,
-      "event": "created",
-      "active": true,
+      "event": "deactivated",
+      "active": false,
       "status": "Approved",
-      "roles": "Worker",
+      "roles": [
+                "Worker"
+      ],
       "personal_details": {
         "title": "mr",
         "first_name": "James",
         "last_name": "Smith",
         "current_address": {
-          "address1": "Flat 86 The Stables",
-          "address2": "Bridge Lane",
-          "city": "London",
-          "county": "Buckinghamshire",
-          "postcode": "N129JU"
+ "address1": "15882 Hessel Village",
+                    "address2": "Apt. 693",
+                    "city": "Hahnland",
+                    "postcode": "DA67 3YH",
+                    "country_id": 28255,
+                    "company_id": 1,
+                    "county_id": 9998         
         },
-        "correspondence_address": null,
+        "correspondence_address": {
+                    "address1": "15882 Hessel Village",
+                    "address2": "Apt. 693",
+                    "city": "Hahnland",
+                    "postcode": "DA67 3YH",
+                    "country_id": 28255,
+                    "company_id": 1,
+                    "county_id": 9998
+                },
         "primary_email": "js@gmail.com",
         "secondary_email": null,
         "mobile": "07963489631",
         "date_of_birth": "1985-03-16T00:00:00.000+00:00",
-        "gender": "male",
+        "gender": {
+                    "id": 28,
+                    "name": "Female",
+                    "deleted": false,
+                    "created_at": "2019-01-17T18:44:14.962+00:00",
+                    "updated_at": "2019-01-17T18:44:15.014+00:00",
+                    "company_id": 1
+        },
         "national_insurance_no": "jm123456p"
         },
         "passport_details": {
@@ -967,20 +986,36 @@ e.g.
         "emergency_contact": {
           "name": "Jenny Smith",
           "address": null,
-          "phone": "7963484521"
+          "phone": "7963484521",
+          "company_id": 1
         },
         "bank_detail": {
-          "account_name": "a",
-          "bank_name": null,
-          "account_number": "22222227",
-          "sort_code": "111111",
-          "roll_number": null,
-          "branch_name": "a"
+          "account_name": "Kymberly Friesen",
+                "bank_name": "Bank of England",
+                "roll_number": "123456",
+                "branch_name": "South Yorkshire",
+                "has_account": true,
+                "company_id": 1,
+                "validated_at": null,
+                "bank_address": "200 Samuel Unions",
+                "bank_number": null,
+                "swift_code": null,
+                "bic_code": null,
+                "routing_number": null,
+                "non_uk_bank_details_document_file_name": null,
+                "non_uk_bank_details_document_content_type": null,
+                "non_uk_bank_details_document_file_size": null,
+                "non_uk_bank_details_document_updated_at": null,
+                "account_number": "12345678",
+                "sort_code": "123456",
+                "non_uk_account_number": null,
+                "iban": null
         },
         "pay_grade_detail": {
             "expiry_date": null,
             "payroll_no": "056289",
-            "staff_no": null
+            "staff_no": null,
+            "company_id": 1
         },
         "deactivation_reason": "graduated",
         "payroll_no": "15656415641",
@@ -994,10 +1029,12 @@ e.g.
       "event_id": 818,
       "time": "2018-12-27T15:42:32.615+00:00",
       "user_id": 1137,
-      "event": "created",
-      "active": true,
+      "event": "deactivated",
+      "active": false,
       "status": "Approved",
-      "roles": "Worker",
+      "roles": [
+                "Worker"
+      ],
       "personal_details": {
         "title": "mr",
         "first_name": "Gary",
@@ -1007,14 +1044,24 @@ e.g.
           "address2": null,
           "city": "London",
           "county": "Cambridgeshire",
-          "postcode": "NW785JU"
+          "postcode": "NW785JU",
+          "country_id": 28255,
+          "company_id": 1,
+          "county_id": 9998
         },
         "correspondence_address": null,
         "primary_email": "gb@gmail.com",
         "secondary_email": null,
         "mobile": "079634897521",
         "date_of_birth": "1984-03-15T00:00:00.000+00:00",
-        "gender": "male",
+        "gender": {
+                    "id": 28,
+                    "name": "Female",
+                    "deleted": false,
+                    "created_at": "2019-01-17T18:44:14.962+00:00",
+                    "updated_at": "2019-01-17T18:44:15.014+00:00",
+                    "company_id": 1
+                },
         "national_insurance_no": "jm123456l"
         },
         "passport_details": {
