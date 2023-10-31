@@ -681,7 +681,76 @@ e.g.
             "staff_no": null
         }
       }
-    }
+    },
+    {
+            "event_id": 36059,
+            "time": "2023-10-31T15:26:00.681+00:00",
+            "user_id": 125,
+            "event": "created",
+            "active": true,
+            "status": "Interview scheduled",
+            "roles": [
+                "Worker"
+            ],
+            "personal_details": {
+                "title": "mr",
+                "first_name": "Worker 15",
+                "last_name": "DT",
+                "current_address": {
+                    "address1": "Loughborough University",
+                    "address2": "Brixton Road",
+                    "city": "Loughborough",
+                    "postcode": "LE113TU",
+                    "country_id": null,
+                    "company_id": 1,
+                    "county_id": 10000
+                },
+                "correspondence_address": {
+                    "address1": "Loughborough University",
+                    "address2": "Brixton Road",
+                    "city": "Loughborough",
+                    "postcode": "LE113TU",
+                    "country_id": null,
+                    "company_id": 1,
+                    "county_id": 10000
+                },
+                "primary_email": "euser007-dw15@yahoo.com",
+                "secondary_email": "euser007-dw15@yahoo.com",
+                "mobile": "07889743314",
+                "date_of_birth": "1986-11-16T00:00:00.000+00:00",
+                "gender": {
+                    "id": 27,
+                    "name": "Male",
+                    "deleted": false,
+                    "created_at": "2019-01-17T18:44:14.960+00:00",
+                    "updated_at": "2019-01-17T18:44:15.013+00:00",
+                    "company_id": 1
+                },
+                "national_insurance_no": "JG462182K"
+            },
+            "passport_details": {
+                "passport_no": "16CR86354",
+                "passport_expiry": "2022-01-31T00:00:00.000+00:00",
+                "issuing_country": "uk"
+            },
+            "work_permission": {
+                "visa_expiry": null,
+                "visa_number": null
+            },
+            "equal_opportunity": {
+                "ethnic_origin": null,
+                "nationality": null,
+                "disabled": null
+            },
+            "emergency_contact": {
+                "name": "sada",
+                "address": "sad",
+                "phone": "07879843313",
+                "company_id": 1
+            },
+            "bank_detail": null,
+            "pay_grade_detail": null
+        }
   ]
 }
 ```
@@ -865,7 +934,76 @@ e.g.
             "staff_no": null
         }
       }
-    }
+    },
+    {
+            "event_id": 36059,
+            "time": "2023-10-31T15:26:00.681+00:00",
+            "user_id": 125,
+            "event": "created",
+            "active": true,
+            "status": "Interview scheduled",
+            "roles": [
+                "Worker"
+            ],
+            "personal_details": {
+                "title": "mr",
+                "first_name": "Worker 15",
+                "last_name": "DT",
+                "current_address": {
+                    "address1": "Loughborough University",
+                    "address2": "Brixton Road",
+                    "city": "Loughborough",
+                    "postcode": "LE113TU",
+                    "country_id": null,
+                    "company_id": 1,
+                    "county_id": 10000
+                },
+                "correspondence_address": {
+                    "address1": "Loughborough University",
+                    "address2": "Brixton Road",
+                    "city": "Loughborough",
+                    "postcode": "LE113TU",
+                    "country_id": null,
+                    "company_id": 1,
+                    "county_id": 10000
+                },
+                "primary_email": "euser007-dw15@yahoo.com",
+                "secondary_email": "euser007-dw15@yahoo.com",
+                "mobile": "07867743314",
+                "date_of_birth": "1986-11-16T00:00:00.000+00:00",
+                "gender": {
+                    "id": 27,
+                    "name": "Male",
+                    "deleted": false,
+                    "created_at": "2019-01-17T18:44:14.960+00:00",
+                    "updated_at": "2019-01-17T18:44:15.013+00:00",
+                    "company_id": 1
+                },
+                "national_insurance_no": "JG462182K"
+            },
+            "passport_details": {
+                "passport_no": "16CR86354",
+                "passport_expiry": "2022-01-31T00:00:00.000+00:00",
+                "issuing_country": "uk"
+            },
+            "work_permission": {
+                "visa_expiry": null,
+                "visa_number": null
+            },
+            "equal_opportunity": {
+                "ethnic_origin": null,
+                "nationality": null,
+                "disabled": null
+            },
+            "emergency_contact": {
+                "name": "sada",
+                "address": "sad",
+                "phone": "07898743313",
+                "company_id": 1
+            },
+            "bank_detail": null,
+            "pay_grade_detail": null
+        }
   ]
 }
 ```
