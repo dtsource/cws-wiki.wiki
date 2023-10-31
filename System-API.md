@@ -938,7 +938,7 @@ e.g.
         "first_name": "James",
         "last_name": "Smith",
         "current_address": {
- "address1": "15882 Hessel Village",
+                    "address1": "15882 Hessel Village",
                     "address2": "Apt. 693",
                     "city": "Hahnland",
                     "postcode": "DA67 3YH",
@@ -990,7 +990,7 @@ e.g.
           "company_id": 1
         },
         "bank_detail": {
-          "account_name": "Kymberly Friesen",
+                "account_name": "Kymberly Friesen",
                 "bank_name": "Bank of England",
                 "roll_number": "123456",
                 "branch_name": "South Yorkshire",
