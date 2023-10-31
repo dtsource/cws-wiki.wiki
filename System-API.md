@@ -562,7 +562,9 @@ e.g.
       "event": "created",
       "active": true,
       "status": "Approved",
-      "roles": "Worker",
+      "roles": [
+                "Worker"
+      ],
       "personal_details": {
         "title": "mr",
         "first_name": "James",
@@ -602,12 +604,26 @@ e.g.
           "phone": "7963484521"
         },
         "bank_detail": {
-          "account_name": "a",
-          "bank_name": null,
-          "account_number": "22222227",
-          "sort_code": "111111",
-          "roll_number": null,
-          "branch_name": "a"
+                "account_name": "Charles Darwin",
+                "bank_name": "bank",
+                "roll_number": "roll",
+                "branch_name": "branch",
+                "has_account": true,
+                "company_id": 1,
+                "validated_at": "2023-09-18T14:31:14.711+01:00",
+                "bank_address": "ss",
+                "bank_number": null,
+                "swift_code": null,
+                "bic_code": null,
+                "routing_number": null,
+                "non_uk_bank_details_document_file_name": null,
+                "non_uk_bank_details_document_content_type": null,
+                "non_uk_bank_details_document_file_size": null,
+                "non_uk_bank_details_document_updated_at": null,
+                "account_number": "11111111",
+                "sort_code": "100000",
+                "non_uk_account_number": null,
+                "iban": null          
         },
         "pay_grade_detail": {
             "expiry_date": null,
@@ -1236,10 +1252,14 @@ e.g.
     "user_events": [
         {
             "user_id": 1137,
-		    "event": "created",
+		    "event": "updated",
+                    "event_id": 35932, 
+                    "time": "2022-10-19T11:57:29.628+01:00",
 		    "active": true,
 		    "status": "Approved",
-		    "roles": "Worker",
+		    "roles": [
+                             "Worker"
+                    ],
             "profile_section": "personal detail",
             "changes": [
                 {
@@ -1249,14 +1269,197 @@ e.g.
                     "current": "Joe"
                 }
             ],
+            "profile_section": "eligibility",
+            "changes": [
+                {
+                    "id": 16421,
+                    "field_name": "has_different_hour_restrictions_during_termtime",
+                    "previous": "t",
+                    "current": "empty",
+                    "company_id": 1
+                },
+                {
+                    "id": 16420,
+                    "field_name": "has_working_hour_restrictions",
+                    "previous": "t",
+                    "current": "empty",
+                    "company_id": 1
+                },
+                {
+                    "id": 16419,
+                    "field_name": "has_limited_leave_to_remain",
+                    "previous": "t",
+                    "current": "empty",
+                    "company_id": 1
+                },
+                {
+                    "id": 16418,
+                    "field_name": "share_code_details",
+                    "previous": "asdasdasdas",
+                    "current": "empty",
+                    "company_id": 1
+                },
+                {
+                    "id": 16417,
+                    "field_name": "share_code",
+                    "previous": "asdasdsad",
+                    "current": "empty",
+                    "company_id": 1
+                },
+                {
+                    "id": 16416,
+                    "field_name": "hours_permitted_out_term_time",
+                    "previous": "35.0",
+                    "current": "empty",
+                    "company_id": 1
+                },
+                {
+                    "id": 16415,
+                    "field_name": "hours_permitted_term_time",
+                    "previous": "20.0",
+                    "current": "empty",
+                    "company_id": 1
+                },
+                {
+                    "id": 16414,
+                    "field_name": "documentation_type",
+                    "previous": "share_code_or_online_right_to_work_check",
+                    "current": "passport",
+                    "company_id": 1
+                },
+                {
+                    "id": 16413,
+                    "field_name": "passport_expiry",
+                    "previous": "empty",
+                    "current": "2025-10-29 00:00:00 +0000",
+                    "company_id": 1
+                },
+                {
+                    "id": 16412,
+                    "field_name": "passport_no",
+                    "previous": "empty",
+                    "current": "221321412",
+                    "company_id": 1
+                },
+                {
+                    "id": 16411,
+                    "field_name": "passport_type",
+                    "previous": "empty",
+                    "current": "international",
+                    "company_id": 1
+                },
+                {
+                    "id": 16410,
+                    "field_name": "has_passport",
+                    "previous": "f",
+                    "current": "t",
+                    "company_id": 1
+                },
+                {
+                    "id": 16409,
+                    "field_name": "updated_at",
+                    "previous": "2023-10-19 11:57:29 +0100",
+                    "current": "2023-10-31 14:07:35 +0000",
+                    "company_id": 1
+                }
+            ],
             "payroll_no": "156"
         },
         {
+            "user_id": 115,
+            "event": "updated",
+            "event_id": 36019,
+            "time": "2023-10-31T14:09:17.383+00:00",
+            "active": true,
+            "status": "Interview scheduled",
+            "roles": [
+                "Worker"
+            ],
+            "profile_section": "eligibility",
+            "changes": [
+                {
+                    "id": 16444,
+                    "field_name": "visa_check_date",
+                    "previous": "empty",
+                    "current": "2023-10-31 00:00:00 +0000",
+                    "company_id": 1
+                },
+                {
+                    "id": 16443,
+                    "field_name": "visa_checked_by",
+                    "previous": "empty",
+                    "current": "John",
+                    "company_id": 1
+                },
+                {
+                    "id": 16442,
+                    "field_name": "hours_permitted_out_term_time",
+                    "previous": "empty",
+                    "current": "40.0",
+                    "company_id": 1
+                },
+                {
+                    "id": 16441,
+                    "field_name": "hours_permitted_term_time",
+                    "previous": "empty",
+                    "current": "20.0",
+                    "company_id": 1
+                },
+                {
+                    "id": 16440,
+                    "field_name": "visa_number",
+                    "previous": "empty",
+                    "current": "123123123",
+                    "company_id": 1
+                },
+                {
+                    "id": 16439,
+                    "field_name": "rtw_check_date",
+                    "previous": "empty",
+                    "current": "2023-10-27 00:00:00 +0100",
+                    "company_id": 1
+                },
+                {
+                    "id": 16438,
+                    "field_name": "rtw_checked_by",
+                    "previous": "empty",
+                    "current": "John",
+                    "company_id": 1
+                },
+                {
+                    "id": 16437,
+                    "field_name": "visa_type_id",
+                    "previous": "empty",
+                    "current": "8",
+                    "company_id": 1
+                },
+                {
+                    "id": 16436,
+                    "field_name": "visa_expiry_date",
+                    "previous": "2023-10-26 00:00:00 +0100",
+                    "current": "2025-10-31 00:00:00 +0000",
+                    "company_id": 1
+                },
+                {
+                    "id": 16435,
+                    "field_name": "updated_at",
+                    "previous": "2023-10-31 14:07:35 +0000",
+                    "current": "2023-10-31 14:09:17 +0000",
+                    "company_id": 1
+                }
+            ],
+            "payroll_no": "gsdgasdad"
+        },
+        {
             "user_id": 1137,
-		    "event": "created",
+		    "event": "updated",
+                    "event_id": 35934, 
+                    "time": "2022-10-19T11:57:30.111+01:00",
 		    "active": true,
 		    "status": "Approved",
-		    "roles": "Worker",
+		    "roles": [
+                      "Worker"
+                    ],
             "profile_section": "bank detail",
             "changes": [
                 {
@@ -1272,11 +1475,44 @@ e.g.
                     "current": "111115"
                 }
             ],
+            "profile_section": "tax detail",
+            "changes": [
+                {
+                    "id": 16400,
+                    "field_name": "statement_applied",
+                    "previous": "f",
+                    "current": "empty",
+                    "company_id": 1
+                },
+                {
+                    "id": 16399,
+                    "field_name": "loan_type_id",
+                    "previous": "8",
+                    "current": "empty",
+                    "company_id": 1
+                },
+                {
+                    "id": 16398,
+                    "field_name": "has_loan",
+                    "previous": "t",
+                    "current": "empty",
+                    "company_id": 1
+                },
+                {
+                    "id": 16397,
+                    "field_name": "starter_declaration_id",
+                    "previous": "18",
+                    "current": "empty",
+                    "company_id": 1
+                }
+            ],
             "payroll_no": "156"
         },
         {
             "user_id": 1137,
-	        "event": "created",
+	        "event": "updated",
+                "event_id": 35939, 
+                "time": "2022-10-19T11:57:30.111+01:00",
 	        "active": true,
 	        "status": "Approved",
 	        "roles": "Worker",
