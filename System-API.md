@@ -1545,7 +1545,7 @@ e.g.
         },
         {
             "user_id": 1137,
-	        "event": "created",
+	        "event": "updated",
 	        "active": true,
 	        "status": "Approved",
 	        "roles": "Worker",
