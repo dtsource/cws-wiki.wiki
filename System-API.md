@@ -1154,7 +1154,9 @@ e.g.
       "event": "approved",
       "active": true,
       "status": "Approved",
-      "roles": "Worker",
+      "roles": [
+                "Worker"
+      ],
       "personal_details": {
         "title": "mr",
         "first_name": "James",
@@ -1164,14 +1166,24 @@ e.g.
           "address2": "Bridge Lane",
           "city": "London",
           "county": "Buckinghamshire",
-          "postcode": "N129JU"
+          "postcode": "N129JU",
+          "country_id": 28255,
+          "company_id": 1,
+          "county_id": 10005
         },
         "correspondence_address": null,
         "primary_email": "js@gmail.com",
         "secondary_email": null,
         "mobile": "07963489631",
         "date_of_birth": "1985-03-16T00:00:00.000+00:00",
-        "gender": "male",
+        "gender": {
+                    "id": 43,
+                    "name": "Prefer not to say",
+                    "deleted": false,
+                    "created_at": "2019-04-05T11:27:10.681+01:00",
+                    "updated_at": "2019-04-05T11:27:10.681+01:00",
+                    "company_id": 1
+        },
         "national_insurance_no": "jm123456p"
         },
         "passport_details": {
@@ -1191,20 +1203,36 @@ e.g.
         "emergency_contact": {
           "name": "Jenny Smith",
           "address": null,
-          "phone": "7963484521"
+          "phone": "7963484521",
+          "company_id": 1
         },
         "bank_detail": {
-          "account_name": "a",
-          "bank_name": null,
-          "account_number": "22222227",
-          "sort_code": "111111",
-          "roll_number": null,
-          "branch_name": "a"
+                "account_name": null,
+                "bank_name": "Barclays Bank",
+                "roll_number": null,
+                "branch_name": null,
+                "has_account": false,
+                "company_id": 1,
+                "validated_at": null,
+                "bank_address": "60780 Wolf Trail",
+                "bank_number": "123456",
+                "swift_code": "123456",
+                "bic_code": "123456",
+                "routing_number": "123456",
+                "non_uk_bank_details_document_file_name": null,
+                "non_uk_bank_details_document_content_type": null,
+                "non_uk_bank_details_document_file_size": null,
+                "non_uk_bank_details_document_updated_at": null,
+                "account_number": null,
+                "sort_code": null,
+                "non_uk_account_number": "123456",
+                "iban": "123456"
         },
         "pay_grade_detail": {
             "expiry_date": null,
             "payroll_no": "056289",
-            "staff_no": null
+            "staff_no": null,
+            "company_id": 1
         }
       }
     },
@@ -1213,7 +1241,9 @@ e.g.
       "event": "approved",
       "active": true,
       "status": "Approved",
-      "roles": "Worker",
+      "roles": [
+                "Worker"
+      ],
       "personal_details": {
         "title": "mr",
         "first_name": "Gary",
@@ -1223,14 +1253,24 @@ e.g.
           "address2": null,
           "city": "London",
           "county": "Cambridgeshire",
-          "postcode": "NW785JU"
+          "postcode": "NW785JU",
+          "country_id": 28255,
+          "company_id": 1,
+          "county_id": 10068
         },
         "correspondence_address": null,
         "primary_email": "gb@gmail.com",
         "secondary_email": null,
         "mobile": "079634897521",
         "date_of_birth": "1984-03-15T00:00:00.000+00:00",
-        "gender": "male",
+        "gender": {
+                    "id": 28,
+                    "name": "Female",
+                    "deleted": false,
+                    "created_at": "2019-01-17T18:44:14.962+00:00",
+                    "updated_at": "2019-01-17T18:44:15.014+00:00",
+                    "company_id": 1
+        },
         "national_insurance_no": "jm123456l"
         },
         "passport_details": {
