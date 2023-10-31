@@ -746,7 +746,9 @@ e.g.
       "event": "created",
       "active": true,
       "status": "Approved",
-      "roles": "Worker",
+      "roles": [
+                "Worker"
+      ],
       "personal_details": {
         "title": "mr",
         "first_name": "James",
