@@ -511,7 +511,7 @@ A date dependent request will retrieve all user-events since the given date or t
 
 #### 1. User events since you made the last request
 
-When the GET Request is made with only the subsidiary code params appended to the end of the URL e.g. `/api/v1/user_events/created?subsidiary[code]=123`. The sever will return user events that have occurred since the last time a request was made.
+When the GET Request is made with only the subsidiary code params appended to the end of the URL e.g. `/api/v1/user_events/created?subsidiary[code]=123`. The server will return user events that have occurred since the last time a request was made.
 
 #### 2. User events since the given date
 
