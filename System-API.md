@@ -515,7 +515,7 @@ When the GET Request is made with only the subsidiary code params appended to th
 
 #### 2. User events since the given date
 
-When the GET Request is made with the subsidiary code and since params appended to the end of the URL e.g. `/api/v1/user_events/created?subsidiary[code]=123&since=2019-12-15`. The sever will return user events since the given date.
+When the GET Request is made with the subsidiary code and since params appended to the end of the URL e.g. `/api/v1/user_events/created?subsidiary[code]=123&since=2019-12-15`. The server will return user events since the given date.
 
 ### Event ID Request
 
